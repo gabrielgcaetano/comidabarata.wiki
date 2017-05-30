@@ -1,10 +1,6 @@
-![34-SENAC](/uploads/9e84993e761a833f19a6a084b2242546/34-SENAC.jpg)
+![](https://github.com/gabrielgcaetano/comidabarata/blob/master/34-SENAC.jpg)
 
-# ComidaBarata.com
-
-O Projeto Voltado para Sustentabilidade.
-
-#### Orientando
+# Orientando
 
 Gabriel Goulart Caetano
 
