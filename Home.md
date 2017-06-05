@@ -103,10 +103,10 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
-| Fazer o Levantamento de Funcionalidades  |  V  |  V  |   O  |     |     |     |     |     |     |     |
-| Estudar e Definir tecnologias do projeto |     |  V  |   O  |  X  |  X  |     |     |     |     |     |
-| Gerar diagramas de   classe ou ER        |     |  V  |   O  |     |     |     |     |     |     |     |
-| Gerar diagramas de   caso de uso         |     |  V  |   O  |     |     |     |     |     |     |     |
+| Fazer o Levantamento de Funcionalidades  |  V  |  V  |   V  |     |     |     |     |     |     |     |
+| Estudar e Definir tecnologias do projeto |     |  V  |   V  |  O  |  X  |     |     |     |     |     |
+| Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
+| Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
 | Desenvolver área administrativa          |     |     |      |     |     |  X  |  X  |     |     |     |
 | Desenvolver área cliente                 |     |     |      |     |     |  X  |  X  |     |     |     |
 | Reunião com representante da empresa     |     |     |      |     |     |  X  |  X  |     |     |     |
@@ -115,8 +115,8 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 | Desenvolver gráfico salvo x perdido      |     |     |      |     |     |     |     |     |  X  |     |
 | Desenvolver denúncia de conteúdo         |     |     |      |     |     |     |     |  X  |     |     |
 | Implantação da aplicação                 |     |     |      |     |     |     |     |  X  |  X  |     |
-| Modelar banco   de dados                 |     |  V  |   O  |     |     |     |     |     |     |     |
-| Elaborar relatório final                 |     |  *  |   *  |  X  |     |     |     |     |     |     |
+| Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
+| Elaborar relatório final                 |     |  V  |   V  |  O  |     |     |     |     |     |     |
 | Elaborar artigo                          |     |     |      |     |     |  X  |  X  |  X  |     |     |
 | Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
 
