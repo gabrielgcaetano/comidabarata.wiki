@@ -92,12 +92,11 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 
 ### 6. Diagrama ER
 
-![diagramaER](/uploads/4cf5c03e08063773bd57ada4e1d206af/diagramaER.png)
+![](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/diagramaER.png)
 
 ### 7. Diagrama Caso de Uso
 
-![Diagrama_Casos_de_Uso_comidabarata](/uploads/502c05af2c5bb83be7480e6fcb71d792/Diagrama_Casos_de_Uso_comidabarata.png)
-
+![](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama_Casos_de_Uso_comidabarata.png)
 
 ### 8.	Cronograma
 
