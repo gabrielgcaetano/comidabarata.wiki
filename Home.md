@@ -2,6 +2,8 @@
 
 # ComidaBarata.com
 
+O Projeto Voltado para Sustentabilidade.
+
 #### Orientando
 
 Gabriel Goulart Caetano
