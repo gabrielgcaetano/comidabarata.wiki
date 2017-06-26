@@ -15,15 +15,9 @@ Email - gabriel.goulartcaetano@gmail.com
 Prof. Me. Angelo Gonçalves Luz
 
 
-### 1.	Motivação/Justificativa
+### 1.	Introdução
 
 Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a Embrapa, o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
-
-### 2.	Objetivos
-Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
-
-#### 2.1. Objetivo Geral
-
 O sistema irá realizar a comercialização de produtos alimentícios prestes a perder a validade.
 
 #### 2.2. Objetivos Específicos
