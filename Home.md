@@ -34,10 +34,6 @@ O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portuga
 ![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
 Figura 2, Imagem da pagina do GoodAfter
 
-
-
-
-
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
 Neste tópico iremos abordar os requisitos funcionais e não funcionais do sistema.
@@ -96,8 +92,11 @@ O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framewor
 
 Figura 3, Tecnologias utilizadas.
 
-### 6. Diagrama ER
-O modelo de entidade e relacionamento utilizado no projeto na figura 4.
+Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
+O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na figura 4, as seguintes tabelas são as principais do sistema.
+A tabela “Produto” é responsável por armazenar todo produto cadastrado no site.
+A tabela “User” é responsável por armazenar os usuários do sistema.
+A tabela “Denuncia” é responsável por armazenar as denúncias feita por usuários do sistema.
 
 ![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
 
