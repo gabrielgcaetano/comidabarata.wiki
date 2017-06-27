@@ -21,7 +21,6 @@ O projeto sera desenvolvido para web onde contara com diversas tecnologias englo
 ### 2. Referencial Teórico
 
 Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a Embrapa, o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
-O objetivo do sistema é realizar a comercialização de produtos alimentícios prestes a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo. Pensando nisso será desenvolvido um website em php que conta com uma area Administrativa para a empresa e uma área para o usuário poder adquirir os produtos.
 
 Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na figura 1.
 
@@ -31,7 +30,6 @@ Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é
 Figuta 1, Imagem do app Flash Food
 ```
 
-
 O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na figura 2.
 
 ![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
@@ -39,6 +37,16 @@ O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portuga
 ```
 Figura 2, Imagem da pagina do GoodAfter
 ```
+
+O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, ele conta com uma área Administrativa para a empresa e uma área para o usuário poder adquirir os produtos.
+
+### Comparativo
+
+| Sistema          | Plataforma | Responsivo | Gráficos e Relatórios | Para uso    |
+|------------------|------------|------------|-----------------------|-------------|
+| ComidaBarata.com | web        | Sim        | Sim                   | Comunitário |
+| GoodAfter        | web        | Sim        | Não Informado         | Próprio     |
+| FlashFood        | Mobile     | Não        | Não Informado         | Comunitário |
 
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
