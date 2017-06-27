@@ -35,7 +35,10 @@ Figuta 1, Imagem do app Flash Food
 O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na figura 2.
 
 ![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
+
+```
 Figura 2, Imagem da pagina do GoodAfter
+```
 
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
@@ -93,7 +96,9 @@ O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framewor
 
 ![tecnologias](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/todasTecnologias.png)
 
+```
 Figura 3, Tecnologias utilizadas.
+```
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
 O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na figura 4, as seguintes tabelas são as principais do sistema.
@@ -103,7 +108,9 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 
 ![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
 
+```
 Figura 4, Diagrama ER
+```
 
 ### 7. Diagrama Caso de Uso
 
