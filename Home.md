@@ -119,9 +119,9 @@ O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar re
 
 ![Casouso](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama%20Casos%20de%20Uso%20comidabarata.png)
 
-´´´
+```
 Figura 5, Diagrama Caso de Uso
-´´´
+```
 
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
