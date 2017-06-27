@@ -27,7 +27,10 @@ Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é
 
 ![Flashfood](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/flashfood.png)
 
+```
 Figuta 1, Imagem do app Flash Food
+```
+
 
 O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na figura 2.
 
