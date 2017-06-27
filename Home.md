@@ -112,13 +112,16 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 Figura 4, Diagrama ER
 ```
 
-### 7. Diagrama Caso de Uso
-
-O diagrama de caso de uso pode ser visto a seguir na figura 5 e tem como objetivo mostrar as funcionalidades que cada tipo de usuário pode realizar no sistema.
+O diagrama de Casos de Uso pode ser visto a seguir na figura 5 e descreve o cenário com as funções do sistema, conforme mostra a Figura X, são identificados 3 atores responsáveis pela interação com o sistema.
+O ator “Usuário Físico” pode pesquisar os produtos, comprar, denunciar oferta com dados incorretos.
+O ator “Usuário Jurídico” pode anunciar um produto, destacar o anuncio, gerar relatórios e gráficos.
+O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar relatórios e gráficos.
 
 ![Casouso](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama%20Casos%20de%20Uso%20comidabarata.png)
 
+´´´
 Figura 5, Diagrama Caso de Uso
+´´´
 
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
