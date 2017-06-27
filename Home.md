@@ -38,7 +38,7 @@ O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portuga
 Figura 2, Imagem da pagina do GoodAfter
 ```
 
-O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, ele conta com uma área Administrativa para a empresa e uma área para o usuário poder adquirir os produtos.
+O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, mas com opção de vender produtos longe de perder a validade, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário poder adquirir os produtos.
 
 ### Comparativo
 
@@ -47,6 +47,10 @@ O ComidaBarata.com é um Website responsivo acessível a todas as plataformas at
 | ComidaBarata.com | web        | Sim        | Sim                   | Comunitário |
 | GoodAfter        | web        | Sim        | Não Informado         | Próprio     |
 | FlashFood        | Mobile     | Não        | Não Informado         | Comunitário |
+
+### Por que usar ComidaBarata.com
+
+O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negocio e podendo gerenciar suas vendas diretamente no sistema.
 
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
@@ -187,6 +191,12 @@ Figura 9, Imagem da tela de minhas ofertas.
 | Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
+
+| Professor | Consideração                                                                                                                                                           | Ajuste                                                |
+|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| Edécio    | - senha: varchar(40) para criptografaruser. <br /> - documento int, cep int, tel int… (conferir).                                                                            | Foi revisado e ajustado as colunas no banco de dados. |
+| Carlos    | - Deve ter o controle do alimento apresentado no banco de dados (validade - fabricação…). <br /> - Alinhar no sistema a funcionalidade de foto vinculada com o ID do produto. | Foi ajustado no banco e alinhado no sistema.          |
+
 
 ### 9. Referências
 
