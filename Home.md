@@ -14,25 +14,29 @@ Email - gabriel.goulartcaetano@gmail.com
 
 Prof. Me. Angelo Gonçalves Luz
 
-
 ### 1.	Introdução
+O website ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
+O projeto sera desenvolvido para web onde contara com diversas tecnologias englobadas para melhor interação do usuário com o sistema, contando com um sistema responsivo para ser utilizado em navegadores de celulares ate computadores.
+
+### 2. Referencial Teórico
 
 Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a Embrapa, o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
-O sistema irá realizar a comercialização de produtos alimentícios prestes a perder a validade.
+O objetivo do sistema é realizar a comercialização de produtos alimentícios prestes a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo. Pensando nisso será desenvolvido um website em php que conta com uma area Administrativa para a empresa e uma área para o usuário poder adquirir os produtos.
 
-#### 2.2. Objetivos Específicos
-- Fazer o levantamento de Requisitos Funcionais e Não Funcionais
-- Desenvolver diagrama de E R
-- Desenvolver diagrama de Caso de Uso
-- Desenvolver Banco de Dados
-- Escolher o Layout do sistema Web
-- Aprimorar os conhecimentos das linguagens de programação web
-- Desenvolver uma área administrativa
-- Desenvolver uma área de clientes
-- Reunião com representantes de empresas
-- Realizar testes das funcionalidades implementadas Web
-- Realizar testes de responsividade em dispositivos móvel
-- Implantar a aplicação em uma empresa
+Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na figura 1.
+
+![Flashfood](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/flashfood.png)
+
+Figuta 1, Imagem do app Flash Food
+
+O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na figura 2.
+
+![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
+Figura 2, Imagem da pagina do GoodAfter
+
+
+
+
 
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
@@ -72,35 +76,46 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 
 
 ### 4. Tecnologias Utilizadas
+Para o desenvolvimento do projeto foram realizado análises sobre 7 tecnologias como pode ser visto na figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, FrameWork CodeIgniter e FrameWork Bootstramp.
 
-- HTML5
-- CSS 3
-- JavaScript
-- PHP
-- Banco de dados MySQL
-- FrameWork CodeIgniter
-- FrameWork BootStrap
+O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para extruturação e apresentação de conteudo para a World Wide Web e é a tecnologia chave da internet.
 
-### 5. Sistemas Semelhantes
+O [CSS 3](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) é a segunda mais nova versão das famosas Cascading Style Sheets (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas
 
-## FlashFood
-É um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito.
+O [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) é uma linguagem de programação interpretada. Foi originalmente implementada como parte dos navegadores web para que scripts pudessem ser executados do lado do cliente e interagissem com o usuário sem a necessidade deste script passar pelo servidor, controlando o navegador, realizando comunicação assíncrona e alterando o conteúdo do documento exibido.
+
+O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: Hypertext Preprocessor) é uma linguagem de script open source de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
+
+O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada) como interface.
+
+O [FrameWork CodeIgniter](https://codeigniter.com/) é um poderoso framework PHP com uma pegada muito pequena, construída para desenvolvedores que precisam de um conjunto de ferramentas simples e elegante para criar aplicativos da Web completos.
+
+O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framework HTML, CSS, e JS para desenvolvimento de projetos responsivo e focado para dispositivos móveis na web.
+
+![tecnologias](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/todasTecnologias.png)
+
+Figura 3, Tecnologias utilizadas.
 
 ### 6. Diagrama ER
+O modelo de entidade e relacionamento utilizado no projeto na figura 4.
 
-![](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/diagramaER.png)
+![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
+
+Figura 4, Diagrama ER
 
 ### 7. Diagrama Caso de Uso
 
-![](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama_Casos_de_Uso_comidabarata.png)
+O diagrama de caso de uso pode ser visto a seguir na figura 5 e tem como objetivo mostrar as funcionalidades que cada tipo de usuário pode realizar no sistema.
 
-### 8.	Cronograma
+![Casouso](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama%20Casos%20de%20Uso%20comidabarata.png)
+
+Figura 5, Diagrama Caso de Uso
 
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
 | Fazer o Levantamento de Funcionalidades  |  V  |  V  |   V  |     |     |     |     |     |     |     |
-| Estudar e Definir tecnologias do projeto |     |  V  |   V  |  O  |  X  |     |     |     |     |     |
+| Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  O  |     |     |     |     |     |
 | Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
 | Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
 | Desenvolver área administrativa          |     |     |      |     |     |  X  |  X  |     |     |     |
@@ -112,7 +127,7 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 | Desenvolver denúncia de conteúdo         |     |     |      |     |     |     |     |  X  |     |     |
 | Implantação da aplicação                 |     |     |      |     |     |     |     |  X  |  X  |     |
 | Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
-| Elaborar relatório final                 |     |  V  |   V  |  O  |     |     |     |     |     |     |
+| Elaborar relatório final                 |     |  V  |   V  |  V  |     |     |     |     |     |     |
 | Elaborar artigo                          |     |     |      |     |     |  X  |  X  |  X  |     |     |
 | Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
 
