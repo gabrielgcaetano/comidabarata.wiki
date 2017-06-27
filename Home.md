@@ -123,6 +123,41 @@ O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar re
 Figura 5, Diagrama Caso de Uso
 ```
 
+### Imagens do sistema
+
+A figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
+
+![HotSite](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/hotSite.png)
+
+```
+Figura 6, Imagem do Hotsite 
+```
+
+A figura 7, página de cadastro possui um formulário simples, após seu preenchimento o usuário entrara no sistema e será exibida as ofertas do momento.
+
+![Página de Cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
+
+```
+Figura 7, Imagem da tela de cadastro.
+```
+A figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
+
+![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaOfertas.png)
+
+```
+Figura 8, Imagem da tela de ultimas ofertas.
+```
+
+A figura 9, página dos meus anúncios, pode ser acessada pelo menu a esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
+
+![Meus Produtos](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/meusProdutos.png)
+
+```
+Figura 9, Imagem da tela de minhas ofertas.
+```
+
+### Cronograma
+
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
