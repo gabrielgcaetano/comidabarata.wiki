@@ -20,25 +20,27 @@ O projeto sera desenvolvido para web onde contara com diversas tecnologias englo
 
 ### 2. Referencial Teórico
 
-Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a "[Embrapa](http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade)", o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
+Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos lugares no Top 10 dos países que mais desperdiçam comida, segundo a [Embrapa](http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade), o Brasil estima-se que 46% dessa perda se dá conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou até mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
 
-Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na figura 1.
+### Sistemas Similares
+
+Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na Figura 1.
 
 ![Flashfood](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/flashfood.png)
 
 ```
-Figuta 1, Imagem do app Flash Food
+Figura 1. Imagem do app Flash Food
 ```
 
-O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na figura 2.
+O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na Figura 2.
 
 ![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
 
 ```
-Figura 2, Imagem da pagina do GoodAfter
+Figura 2. Imagem da página do GoodAfter
 ```
 
-O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, mas com opção de vender produtos longe de perder a validade, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário poder adquirir os produtos.
+O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, mas com opção de vender produtos longe de perder a validade, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
 
 ### Comparativo
 
@@ -50,7 +52,7 @@ O ComidaBarata.com é um Website responsivo acessível a todas as plataformas at
 
 ### Por que usar ComidaBarata.com
 
-O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negocio e podendo gerenciar suas vendas diretamente no sistema.
+O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema.
 
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
@@ -82,23 +84,23 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 - RNF 04 - Deve ser usado um banco de dados gratuito
 - RNF 05 - Todas as exclusões realizadas no sistema devem ocorrer de forma aparente, isto é, nada deve ser realmente removida do banco de dados
 - RNF 06 - A aplicação deve ser de fácil utilização
-- RNF 07 - O sistema ira cobrar uma porcentagem do valor da venda a empresa
-- RNF 08 - O sistema irá cobrar uma porcentagem extra dos anuncios destacados em caso de venda
+- RNF 07 - O sistema irá cobrar uma porcentagem do valor da venda a empresa
+- RNF 08 - O sistema irá cobrar uma porcentagem extra dos anúncios destacados em caso de venda
 - RNF 09 - Para acessar a aplicação será necessário o login no sistema por um usuário e senha
 - RNF 10 - O sistema permitirá o cadastro de pessoas físicas e jurídicas
 - RNF 11 - A aplicação será desenvolvida em MVC
 
 
 ### 4. Tecnologias Utilizadas
-Para o desenvolvimento do projeto foram realizado análises sobre 7 tecnologias como pode ser visto na figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, FrameWork CodeIgniter e FrameWork Bootstramp.
+Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
 
-O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para extruturação e apresentação de conteudo para a World Wide Web e é a tecnologia chave da internet.
+O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web e é a tecnologia chave da internet.
 
 O [CSS 3](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) é a segunda mais nova versão das famosas Cascading Style Sheets (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas
 
 O [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) é uma linguagem de programação interpretada. Foi originalmente implementada como parte dos navegadores web para que scripts pudessem ser executados do lado do cliente e interagissem com o usuário sem a necessidade deste script passar pelo servidor, controlando o navegador, realizando comunicação assíncrona e alterando o conteúdo do documento exibido.
 
-O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: Hypertext Preprocessor) é uma linguagem de script open source de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
+O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: Hypertext Preprocessor) é uma linguagem de script *open source* de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
 
 O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada) como interface.
 
@@ -109,7 +111,7 @@ O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framewor
 ![tecnologias](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/todasTecnologias.png)
 
 ```
-Figura 3, Tecnologias utilizadas.
+Figura 3. Tecnologias utilizadas.
 ```
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
@@ -157,10 +159,10 @@ A figura 8, página com as últimas ofertas anunciadas no site, contem no seu me
 ![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaOfertas.png)
 
 ```
-Figura 8, Imagem da tela de ultimas ofertas.
+Figura 8, Imagem da tela de últimas ofertas.
 ```
 
-A figura 9, página dos meus anúncios, pode ser acessada pelo menu a esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
+A figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
 
 ![Meus Produtos](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/meusProdutos.png)
 
@@ -173,7 +175,7 @@ Figura 9, Imagem da tela de minhas ofertas.
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
-| Fazer o Levantamento de Funcionalidades  |  V  |  V  |   V  |     |     |     |     |     |     |     |
+| Fazer o Levantamento de Funcionalidades |  V  |  V  |   V  |     |     |     |     |     |     |     |
 | Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  O  |     |     |     |     |     |
 | Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
 | Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
@@ -188,13 +190,13 @@ Figura 9, Imagem da tela de minhas ofertas.
 | Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
 | Elaborar relatório final                 |     |  V  |   V  |  V  |     |     |     |     |     |     |
 | Elaborar artigo                          |     |     |      |     |     |  X  |  X  |  X  |     |     |
-| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
+| Testar funcionalidades e responsividade |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
 | Professor | Consideração                                                                                                                                                           | Ajuste                                                |
 |-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| Edécio    | - senha: varchar(40) para criptografaruser. <br /> - documento int, cep int, tel int… (conferir).                                                                            | Foi revisado e ajustado as colunas no banco de dados. |
+| Edécio    | - senha: varchar(40) para criptografar. <br /> - documento int, cep int, tel int… (conferir).                                                                            | Foi revisado e ajustado as colunas no banco de dados. |
 | Carlos    | - Deve ter o controle do alimento apresentado no banco de dados (validade - fabricação…). <br /> - Alinhar no sistema a funcionalidade de foto vinculada com o ID do produto. | Foi ajustado no banco e alinhado no sistema.          |
 
 
