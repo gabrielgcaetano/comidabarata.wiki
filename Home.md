@@ -54,6 +54,27 @@ O ComidaBarata.com é um Website responsivo acessível a todas as plataformas at
 
 O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema.
 
+### 2.	Objetivos
+Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
+
+#### 2.1. Objetivo Geral
+
+O sistema irá realizar a comercialização de produtos alimentícios prestes a perder a validade.
+
+#### 2.2. Objetivos Específicos
+- Fazer o levantamento de Requisitos Funcionais e Não Funcionais
+- Desenvolver diagrama de E R
+- Desenvolver diagrama de Caso de Uso
+- Desenvolver Banco de Dados
+- Escolher o Layout do sistema Web
+- Aprimorar os conhecimentos das linguagens de programação web
+- Desenvolver uma área administrativa
+- Desenvolver uma área de clientes
+- Reunião com representantes de empresas
+- Realizar testes das funcionalidades implementadas Web
+- Realizar testes de responsividade em dispositivos móvel
+- Implantar a aplicação em uma empresa
+
 ### 3. Levantamento de Requisitos Funcionais e Não Funcionais
 
 Neste tópico iremos abordar os requisitos funcionais e não funcionais do sistema.
