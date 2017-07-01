@@ -52,9 +52,9 @@ O ComidaBarata.com é um Website responsivo acessível a todas as plataformas at
 
 ### Por que usar ComidaBarata.com
 
-O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema.
-
 ## Projeto de Sistema
+
+O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema.
 
 ### 2.	Objetivos
 Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
