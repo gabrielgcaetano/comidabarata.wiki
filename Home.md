@@ -2,7 +2,7 @@
 
 # ComidaBarata.com
 
-O Projeto Voltado para Sustentabilidade.
+Uma nova forma de ser sustentável.
 
 #### Orientando
 
@@ -12,7 +12,7 @@ Email - gabriel.goulartcaetano@gmail.com
 
 #### Orientador Informal
 
-Prof. Me. Angelo Gonçalves Luz
+Prof. Me. Angelo Gonçalves da Luz
 
 ### 1.	Introdução
 O website ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
@@ -20,7 +20,7 @@ O projeto sera desenvolvido para web onde contara com diversas tecnologias englo
 
 ### 2. Referencial Teórico
 
-Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a Embrapa, o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
+Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos  lugares no Top 10 dos países que mais desperdiçam comida, segundo a "[Embrapa](http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade)", o Brasil estima-se que 46% dessa perda se da conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou ate mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
 
 Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na figura 1.
 
