@@ -92,7 +92,7 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 
 
 ### 4. Tecnologias Utilizadas
-Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
+Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
 
 O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web e é a tecnologia chave da internet.
 
@@ -115,7 +115,7 @@ Figura 3. Tecnologias utilizadas.
 ```
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
-O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na figura 4, as seguintes tabelas são as principais do sistema.
+O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na Figura 4, as seguintes tabelas são as principais do sistema.
 A tabela “Produto” é responsável por armazenar todo produto cadastrado no site.
 A tabela “User” é responsável por armazenar os usuários do sistema.
 A tabela “Denuncia” é responsável por armazenar as denúncias feita por usuários do sistema.
@@ -126,7 +126,7 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 Figura 4, Diagrama ER
 ```
 
-O diagrama de Casos de Uso pode ser visto a seguir na figura 5 e descreve o cenário com as funções do sistema, conforme mostra a Figura X, são identificados 3 atores responsáveis pela interação com o sistema.
+O diagrama de Casos de Uso pode ser visto a seguir na Figura 5 e descreve o cenário com as funções do sistema são identificados 3 atores responsáveis pela interação com o sistema.
 O ator “Usuário Físico” pode pesquisar os produtos, comprar, denunciar oferta com dados incorretos.
 O ator “Usuário Jurídico” pode anunciar um produto, destacar o anuncio, gerar relatórios e gráficos.
 O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar relatórios e gráficos.
@@ -139,35 +139,35 @@ Figura 5, Diagrama Caso de Uso
 
 ### Imagens do sistema
 
-A figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
+A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
 
 ![HotSite](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/hotSite.png)
 
 ```
-Figura 6, Imagem do Hotsite 
+Figura 6. Imagem do Hotsite 
 ```
 
-A figura 7, página de cadastro possui um formulário simples, após seu preenchimento o usuário entrara no sistema e será exibida as ofertas do momento.
+A Figura 7, página de cadastro possui um formulário simples, após seu preenchimento o usuário entrara no sistema e será exibida as ofertas do momento.
 
 ![Página de Cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
 
 ```
-Figura 7, Imagem da tela de cadastro.
+Figura 7. Imagem da tela de cadastro.
 ```
-A figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
+A Figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
 
 ![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaOfertas.png)
 
 ```
-Figura 8, Imagem da tela de últimas ofertas.
+Figura 8. Imagem da tela de últimas ofertas.
 ```
 
-A figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
+A Figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
 
 ![Meus Produtos](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/meusProdutos.png)
 
 ```
-Figura 9, Imagem da tela de minhas ofertas.
+Figura 9. Imagem da tela de minhas ofertas.
 ```
 
 ### Cronograma
