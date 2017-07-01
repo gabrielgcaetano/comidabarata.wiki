@@ -14,17 +14,15 @@ Email - gabriel.goulartcaetano@gmail.com
 
 Prof. Me. Angelo Gonçalves da Luz
 
-### 1.	Introdução
+## 1.	Introdução
 O website ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
 O projeto sera desenvolvido para web onde contara com diversas tecnologias englobadas para melhor interação do usuário com o sistema, contando com um sistema responsivo para ser utilizado em navegadores de celulares ate computadores.
 
-### 2. Referencial Teórico
+## 2. Referencial Teórico
 
 Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para consumo, com esses números ele ocupa um dos lugares no Top 10 dos países que mais desperdiçam comida, segundo a [Embrapa](http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade), o Brasil estima-se que 46% dessa perda se dá conta pelo transporte, venda e consumo. Com base nisso pretende-se criar um local onde as empresas desde grandes corporações ou até mesmo fruteiras, padarias, mini mercados e trabalhadores rurais possam anunciar seus produtos que em breve ira virar desperdício tanto por estar perto dos últimos dias de validade ou no caso de frutas e legumes por não estarem bonitos e apetitosos.
 
-## Projeto de Sistema
-
-### Sistemas Similares
+## 3. Sistemas Similares
 
 Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na Figura 1.
 
@@ -42,7 +40,6 @@ O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portuga
 Figura 2. Imagem da página do GoodAfter
 ```
 
-O ComidaBarata.com é um Website responsivo acessível a todas as plataformas através do navegador, com foco na comercialização de produtos a perder a validade, evitando o desperdício e gerando renda ao mesmo tempo, mas com opção de vender produtos longe de perder a validade, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
 
 ### Comparativo
 
@@ -52,20 +49,19 @@ O ComidaBarata.com é um Website responsivo acessível a todas as plataformas at
 | GoodAfter        | web        | Sim        | Não Informado         | Próprio     |
 | FlashFood        | Mobile     | Não        | Não Informado         | Comunitário |
 
-### Por que usar ComidaBarata.com
+## 4. Projeto de Sistema
 
-## Projeto de Sistema
+O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema. O Website é responsivo acessível a todas as plataformas através do navegador, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
 
-O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema.
-
-### 2.	Objetivos
+### 4.1. Objetivos
 Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
 
-#### 2.1. Objetivo Geral
+#### 4.1.1. Objetivo Geral
 
-O sistema irá realizar a comercialização de produtos alimentícios prestes a perder a validade.
+O sistema realiza a comercialização de produtos alimentícios, com foco nos produtos prestes a perder a validade, mas o sistema aceita produtos em geral com uma longa validade ainda, mas o sistema ira sugerir que a empresa venda-os mais baratos. 
 
-#### 2.2. Objetivos Específicos
+#### 4.1.2. Objetivos Específicos
+
 - Fazer o levantamento de Requisitos Funcionais e Não Funcionais
 - Desenvolver diagrama de E R
 - Desenvolver diagrama de Caso de Uso
@@ -79,11 +75,11 @@ O sistema irá realizar a comercialização de produtos alimentícios prestes a 
 - Realizar testes de responsividade em dispositivos móvel
 - Implantar a aplicação em uma empresa
 
-### 3. Levantamento de Requisitos Funcionais e Não Funcionais
+### 4.2. Levantamento de Requisitos
 
-Neste tópico iremos abordar os requisitos funcionais e não funcionais do sistema.
+Nesta seção iremos abordar os requisitos funcionais e não funcionais do sistema.
 
-#### 3.1. Levantamento de Requisitos Funcionais
+#### 4.2.1. Levantamento de Requisitos Funcionais
 
 - RF 01 - O sistema permitirá usuário se cadastrar.
 - RF 02 - O sistema permitirá o usuário alterar suas informações de perfil
@@ -101,7 +97,7 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 - RF 14 – O usuário terá a opção de desativar a conta
 - RF 15 - O usuário fara uma avaliação da compra
 
-#### 3.2. Requisitos Não-Funcionais
+#### 4.2.2 Requisitos Não-Funcionais
 
 - RNF 01 - Deve ser executado em um servidor web e estar hospedado em um provedor de sites
 - RNF 02 - O sistema será responsivo para ser utilizado em notebooks, tablets, iPad, smartphones
@@ -116,7 +112,7 @@ Neste tópico iremos abordar os requisitos funcionais e não funcionais do siste
 - RNF 11 - A aplicação será desenvolvida em MVC
 
 
-### 4. Tecnologias Utilizadas
+## 4.3 Tecnologias Utilizadas
 Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
 
 O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web e é a tecnologia chave da internet.
@@ -138,11 +134,11 @@ O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framewor
 ```
 Figura 3. Tecnologias utilizadas.
 ```
-### Diagramas
+## 4.4. Diagramas
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
 
-#### Diagrama ER
+### 4.4.1. Diagrama ER
 
 O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na Figura 4, as seguintes tabelas são as principais do sistema.
 A tabela “Produto” é responsável por armazenar todo produto cadastrado no site.
@@ -154,7 +150,7 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 ```
 Figura 4. Diagrama ER
 ```
-#### Diagrama de Casos de Uso
+### 4.4.2 Diagrama de Casos de Uso
 
 O diagrama de Casos de Uso pode ser visto a seguir na Figura 5 e descreve o cenário com as funções do sistema são identificados 3 atores responsáveis pela interação com o sistema.
 O ator “Usuário Físico” pode pesquisar os produtos, comprar, denunciar oferta com dados incorretos.
@@ -167,7 +163,7 @@ O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar re
 Figura 5. Diagrama Caso de Uso
 ```
 
-### Imagens do sistema
+### 4.5. Imagens do sistema
 
 A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
 
@@ -200,7 +196,7 @@ A Figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda 
 Figura 9. Imagem da tela de minhas ofertas.
 ```
 
-### Cronograma
+## 5. Cronograma
 
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -230,7 +226,7 @@ Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 | Carlos    | - Deve ter o controle do alimento apresentado no banco de dados (validade - fabricação…). <br /> - Alinhar no sistema a funcionalidade de foto vinculada com o ID do produto. | Foi ajustado no banco e alinhado no sistema.          |
 
 
-### 9. Referências
+### 6. Referências
 
 [Agencia Brasil] Elaine Patricia Cruz – Repórter da Agência Brasil Disponível em: http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade.  Acesso em: 12/03/2017.
 
