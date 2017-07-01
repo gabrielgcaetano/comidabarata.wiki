@@ -113,8 +113,12 @@ O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framewor
 ```
 Figura 3. Tecnologias utilizadas.
 ```
+### Diagramas
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
+
+#### Diagrama ER
+
 O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na Figura 4, as seguintes tabelas são as principais do sistema.
 A tabela “Produto” é responsável por armazenar todo produto cadastrado no site.
 A tabela “User” é responsável por armazenar os usuários do sistema.
@@ -123,8 +127,9 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 ![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
 
 ```
-Figura 4, Diagrama ER
+Figura 4. Diagrama ER
 ```
+#### Diagrama de Casos de Uso
 
 O diagrama de Casos de Uso pode ser visto a seguir na Figura 5 e descreve o cenário com as funções do sistema são identificados 3 atores responsáveis pela interação com o sistema.
 O ator “Usuário Físico” pode pesquisar os produtos, comprar, denunciar oferta com dados incorretos.
@@ -134,7 +139,7 @@ O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar re
 ![Casouso](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/Diagrama%20Casos%20de%20Uso%20comidabarata.png)
 
 ```
-Figura 5, Diagrama Caso de Uso
+Figura 5. Diagrama Caso de Uso
 ```
 
 ### Imagens do sistema
