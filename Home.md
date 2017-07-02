@@ -2,7 +2,7 @@
 
 # ComidaBarata.com
 
-Uma nova forma de ser sustentável.
+Uma nova forma de ser sustentável e poupando dinheiro.
 
 #### Orientando
 
