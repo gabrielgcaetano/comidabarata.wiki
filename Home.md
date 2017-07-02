@@ -180,7 +180,7 @@ A Figura 7, página de cadastro possui um formulário simples, desenvolvido com 
 ```
 Figura 7. Imagem da tela de cadastro.
 ```
-A Figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
+A Figura 8, página com as últimas ofertas anunciadas no site e produtos em destaque.
 
 ![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtos_ofertas.png)
 
