@@ -15,7 +15,7 @@ Email - gabriel.goulartcaetano@gmail.com
 Prof. Me. Angelo Gonçalves da Luz
 
 ## 1.	Introdução
-O website ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
+O *website* ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
 O projeto sera desenvolvido para web onde contara com diversas tecnologias englobadas para melhor interação do usuário com o sistema, contando com um sistema responsivo para ser utilizado em navegadores de celulares ate computadores.
 
 ## 2. Referencial Teórico
@@ -24,7 +24,7 @@ Hoje o Brasil desperdiça cerca de 41 mil toneladas de alimentos próprios para 
 
 ## 3. Sistemas Similares
 
-Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “match” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na Figura 1.
+Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “*match*” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na Figura 1.
 
 ![Flashfood](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/flashfood.png)
 
@@ -32,14 +32,13 @@ Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é
 Figura 1. Imagem do app Flash Food
 ```
 
-O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de stocks residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na Figura 2.
+O "[GoodAfter](https://goodafter.com/pt/)" é um website desenvolvido em Portugal, de produtos perto ou fora da sua data preferencial e de *stocks* residuais. Busca Transferir para o consumidor a possibilidade de aquisição de produtos de qualidade e mais baratos, a GoodAfter.com constitui uma solução “verde”, na medida em que permite com isso reduzir o desperdício alimentar e os resíduos e poluição relacionados com a sua eliminação, segue na Figura 2.
 
 ![goodafter](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/goodafter_foodwaste.png)
 
 ```
 Figura 2. Imagem da página do GoodAfter
 ```
-
 
 ### Comparativo
 
@@ -51,7 +50,7 @@ Figura 2. Imagem da página do GoodAfter
 
 ## 4. Projeto de Sistema
 
-O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema. O Website é responsivo acessível a todas as plataformas através do navegador, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
+O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema. O *Website* é responsivo acessível a todas as plataformas através do navegador, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
 
 ### 4.1. Objetivos
 Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
@@ -115,13 +114,13 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 ## 4.3 Tecnologias Utilizadas
 Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
 
-O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web e é a tecnologia chave da internet.
+O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a *World Wide Web* e é a tecnologia chave da internet.
 
-O [CSS 3](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) é a segunda mais nova versão das famosas Cascading Style Sheets (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas
+O [CSS 3](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) é a segunda mais nova versão das famosas *Cascading Style Sheets* (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas
 
 O [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) é uma linguagem de programação interpretada. Foi originalmente implementada como parte dos navegadores web para que scripts pudessem ser executados do lado do cliente e interagissem com o usuário sem a necessidade deste script passar pelo servidor, controlando o navegador, realizando comunicação assíncrona e alterando o conteúdo do documento exibido.
 
-O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: Hypertext Preprocessor) é uma linguagem de script *open source* de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
+O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: *Hypertext Preprocessor*) é uma linguagem de script *open source* de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
 
 O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada) como interface.
 
@@ -188,7 +187,7 @@ A Figura 8, página com as últimas ofertas anunciadas no site e produtos em des
 Figura 8. Imagem da tela de últimas ofertas.
 ```
 
-A Figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda Meus Produtos > Lista Produtos, conta com um menu superior com uma opção para cadastrar novo produto, uma caixa de pesquisa de produto por nome de produto.
+A Figura 9, página dos meus anúncios, conta com uma lista dos seus produtos anunciados.
 
 ![Meus Produtos](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/meusProdutos.png)
 
@@ -243,4 +242,24 @@ Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 [Olhar Digital] Renato Santino  Disponível em: https://olhardigital.uol.com.br/noticia/app-tenta-acabar-com-a-fome-no-mundo-e-evitar-desperdicio-de-comida/59146 .  Acesso em: 13/04/2017.
 
 [Flash Food] FLASHFOOD INC Disponível em: http://flashfood.com/ .  Acesso em: 24/04/2017.
+
+[Good After] Good After Disponível em: https://goodafter.com/pt/ .  Acesso em: 05/05/2017.
+
+[Mozilla] Mozilla Developer, HTML 5 Disponível em: https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5 .  Acesso em: 06/05/2017.
+
+[Mozilla] Mozilla Developer, CSS 3 Disponível em: https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3 .  Acesso em: 12/05/2017.
+
+[Mozilla] Mozilla Developer, Java Script Disponível em: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript .  Acesso em: 12/05/2017.
+
+[PHP Group] PHP Group Disponível em: https://secure.php.net/manual/pt_BR/intro-whatis.php .  Acesso em: 18/05/2017.
+
+[Oracle Corporation] Oracle Corporation, MySQL Disponível em: https://dev.mysql.com/doc/ .  Acesso em: 29/05/2017.
+
+[CodeIgniter] CodeIgniter Disponível em: https://codeigniter.com/ .  Acesso em: 29/05/2017.
+
+
+
+
+
+
 
