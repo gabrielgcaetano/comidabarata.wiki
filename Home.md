@@ -182,7 +182,7 @@ Figura 7. Imagem da tela de cadastro.
 ```
 A Figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
 
-![tela de cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
+![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtos_ofertas.png)
 
 ```
 Figura 8. Imagem da tela de últimas ofertas.
