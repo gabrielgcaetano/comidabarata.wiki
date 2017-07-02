@@ -196,9 +196,19 @@ A Figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda 
 Figura 9. Imagem da tela de minhas ofertas.
 ```
 
+Nas Figuras 10 e 11, podemos visualizar alguns dos tipos de gráficos disponíveis no sistema. 
+
 ![Relatório Pizza](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_pizza_marcas.PNG)
 
+```
+Figura 10. Imagem do gráfico de marcas de produtos anunciados.
+```
+
 ![Relatório de Barra](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_barra_top5.PNG)
+
+```
+Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
+```
 
 ## 5. Cronograma
 
