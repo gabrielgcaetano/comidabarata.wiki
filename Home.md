@@ -234,12 +234,6 @@ Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
-| Professor | Consideração                                                                                                                                                           | Ajuste                                                |
-|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| Edécio    | - senha: varchar(40) para criptografar. <br /> - documento int, cep int, tel int… (conferir).                                                                            | Foi revisado e ajustado as colunas no banco de dados. |
-| Carlos    | - Deve ter o controle do alimento apresentado no banco de dados (validade - fabricação…). <br /> - Alinhar no sistema a funcionalidade de foto vinculada com o ID do produto. | Foi ajustado no banco e alinhado no sistema.          |
-
-
 ### 6. Referências
 
 [Agencia Brasil] Elaine Patricia Cruz – Repórter da Agência Brasil Disponível em: http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade.  Acesso em: 12/03/2017.
