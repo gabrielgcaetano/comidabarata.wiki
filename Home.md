@@ -173,7 +173,7 @@ A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site,
 Figura 6. Imagem do Hotsite 
 ```
 
-A Figura 7, página de cadastro possui um formulário simples, após seu preenchimento o usuário entrara no sistema e será exibida as ofertas do momento.
+A Figura 7, página de cadastro possui um formulário simples, desenvolvido com objetivo de ser rápido e prático.
 
 ![Página de Cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
 
