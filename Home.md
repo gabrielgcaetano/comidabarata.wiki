@@ -182,7 +182,7 @@ Figura 7. Imagem da tela de cadastro.
 ```
 A Figura 8, página com as últimas ofertas anunciadas no site, contem no seu menu esquerdo de navegação, canto direito superior uma opção para visualizar seu perfil e logout.
 
-![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaOfertas.png)
+![tela de cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
 
 ```
 Figura 8. Imagem da tela de últimas ofertas.
@@ -195,6 +195,10 @@ A Figura 9, página dos meus anúncios, pode ser acessada pelo menu à esquerda 
 ```
 Figura 9. Imagem da tela de minhas ofertas.
 ```
+
+![Relatório Pizza](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_pizza_marcas.PNG)
+
+![Relatório de Barra](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_barra_top5.PNG)
 
 ## 5. Cronograma
 
