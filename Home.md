@@ -214,12 +214,12 @@ Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
-| Fazer o Levantamento de Funcionalidades |  V  |  V  |   V  |     |     |     |     |     |     |     |
+| Fazer o Levantamento de Funcionalidades  |  V  |  V  |   V  |     |     |     |     |     |     |     |
 | Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  O  |     |     |     |     |     |
 | Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
 | Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
-| Desenvolver área administrativa          |     |     |      |     |     |  X  |  X  |     |     |     |
-| Desenvolver área cliente                 |     |     |      |     |     |  X  |  X  |     |     |     |
+| Desenvolver área administrativa          |     |     |      |     |  O  |  X  |  X  |     |     |     |
+| Desenvolver área cliente                 |     |     |      |     |  O  |  X  |  X  |     |     |     |
 | Reunião com representante da empresa     |     |     |      |     |     |  X  |  X  |     |     |     |
 | Desenvolver relatório de venda mensal    |     |     |      |     |     |     |  X  |     |     |     |
 | Desenvolver relatório de anúncios ativos |     |     |      |     |     |     |     |  X  |     |     |
@@ -229,11 +229,15 @@ Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
 | Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
 | Elaborar relatório final                 |     |  V  |   V  |  V  |     |     |     |     |     |     |
 | Elaborar artigo                          |     |     |      |     |     |  X  |  X  |  X  |     |     |
-| Testar funcionalidades e responsividade |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
+| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
-### 6. Referências
+## 6. Conclusões 
+
+Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, na segunda etapa será finalizada as áreas dos clientes e administrativa, Elaboração de gráficos, estudo de tecnologias para desenvolver relatórios, será buscado empresas para implantar a ideia.  
+
+## 7. Referências
 
 [Agencia Brasil] Elaine Patricia Cruz – Repórter da Agência Brasil Disponível em: http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade.  Acesso em: 12/03/2017.
 
