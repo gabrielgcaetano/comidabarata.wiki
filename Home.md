@@ -112,7 +112,7 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 
 
 ## 4.3 Tecnologias Utilizadas
-Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstramp.
+Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstrap.
 
 O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a *World Wide Web* e é a tecnologia chave da internet.
 
