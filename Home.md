@@ -150,7 +150,7 @@ A tabela “Produto” é responsável por armazenar todo produto cadastrado no 
 A tabela “User” é responsável por armazenar os usuários do sistema.
 A tabela “Denuncia” é responsável por armazenar as denúncias feita por usuários do sistema.
 
-![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
+![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER20170922.PNG)
 
 ```
 Figura 3. Diagrama ER
@@ -172,7 +172,7 @@ Figura 5. Diagrama Caso de Uso
 
 A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
 
-![HotSite](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/hotSite.png)
+![HotSite](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaPrincipal20170922.PNG)
 
 ```
 Figura 6. Imagem do Hotsite 
