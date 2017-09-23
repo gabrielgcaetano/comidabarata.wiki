@@ -170,12 +170,12 @@ Figura 5. Diagrama Caso de Uso
 
 ### 3.5. Imagens do sistema
 
-A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
+A figura 6, trás o layout da pagina principal da aplicação, onde estão disponíveis o menu para navegação em todas as subcategorias de produtos, um campo destinado a pesquisa dos produtos e os últimos anúncios dos 3 modos de exibição de anuncio Últimos Anúncios, Anúncios em Destaque e Anúncios de Produtos a Vencer.
 
-![HotSite](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaPrincipal20170922.PNG)
+![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaPrincipal20170922.PNG)
 
 ```
-Figura 6. Imagem do Hotsite 
+Figura 6. Imagem da página inicial do Sistema 
 ```
 
 A Figura 7, página de cadastro possui um formulário simples, desenvolvido com objetivo de ser rápido e prático.
