@@ -1,6 +1,6 @@
 ![](https://github.com/gabrielgcaetano/comidabarata/blob/master/34-SENAC.jpg)
 
-# ComidaBarata.com
+# ComidaBarata.com.br
 
 Uma nova forma de ser sustentável e poupando dinheiro.
 
