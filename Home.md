@@ -267,6 +267,9 @@ Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, n
 
 [CodeIgniter] CodeIgniter Disponível em: https://codeigniter.com/ .  Acesso em: 29/05/2017.
 
+[Marcos Santos] Leis Disponível em: http://www.portaldomarcossantos.com.br/2014/02/18/lei-prazo-de-vencimento-determina-que-produtos-proximos-da-data-de-validade-devem-ser-expostos-em-gondolas-especificas/ .  Acesso em: 20/07/2017.
+
+
 
 
 
