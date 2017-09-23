@@ -10,11 +10,9 @@ Gabriel Goulart Caetano
 
 Email - gabriel.goulartcaetano@gmail.com
 
-#### Orientador Informal
+#### Orientador
 
 Prof. Me. Angelo Gonçalves da Luz
-
-Email - gabriel.goulartcaetano@gmail.com
 
 ## 1.	Introdução
 O *website* ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
