@@ -28,7 +28,7 @@ Segundo a [Embrapa](http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/bra
 
 Segundo o código de defesa do consumidor, pode ser efetuada a venda de qualquer produto alimentícia se o mesmo ainda estiver dentro da validade, a partir do dia 15 de janeiro 2014, foi colocada em pratica oficialmente a Lei nº 3997/14 “Lei do Prazo de Vencimento” todos os supermercados e estabelecimentos afins são obrigados a colocar gôndolas específicas para os produtos que estão próximos da data de vencimento. Todos os itens expostos nessas prateleiras deverão estar acompanhados de placa informativa, colocada em local de destaque com o prazo de validade. A placa deverá ter medida mínima de 30 cm de altura por 60 cm de largura, contendo os seguintes dizeres: “Produtos com prazo de validade próximo ao vencimento”. Em caso de descumprimento, a lei prevê, inicialmente, advertência para estabelecimento. No entanto, a partir da primeira reincidência, a multa ao estabelecimento infrator poderá variar de R$ 1 mil a R$ 15 mil, que será revertida ao Fundo Estadual do Consumidor (Condecon).
 
-## 3. Sistemas Similares
+## 2.2. Sistemas Similares
 
 Foi analisado dois sistemas similares: o "[FlashFood](http://flashfood.com/)" é um App desenvolvido no Canadá, visa combater o desperdício, o App é gratuito ele permite que as empresas coloquem uma foto da comida oferecendo descontos de pelo menos 50% mas lembrando o produto tem que estar na validade, o usuário do App poderá receber notificações, após dar o “*match*” é possível reservar o alimento pagando diretamente pelo App com cartão de credito, segue na Figura 1.
 
@@ -54,18 +54,18 @@ Figura 2. Imagem da página do GoodAfter
 | GoodAfter        | web        | Sim        | Não Informado         | Próprio     |
 | FlashFood        | Mobile     | Não        | Não Informado         | Comunitário |
 
-## 4. Projeto de Sistema
+## 3. Projeto de Sistema
 
 O ComidaBarata.com se destaca por ser um sistema de sustentabilidade, mas com diferencial de todo comerciante poder anunciar nele, não é necessário a validade do produto estar perto do final para ser anunciado, o comerciante poderá postar todos seus produtos e incrementar a venda no seu negócio e podendo gerenciar suas vendas diretamente no sistema. O *Website* é responsivo acessível a todas as plataformas através do navegador, ele conta com uma área Administrativa com relatórios e gráficos para a empresa e uma área para o usuário pode adquirir os produtos.
 
-### 4.1. Objetivos
+### 3.1. Objetivos
 Nesta seção será abordar os objetivos Gerais e Específicos do sistema.
 
-#### 4.1.1. Objetivo Geral
+#### 3.1.1. Objetivo Geral
 
 O sistema realiza a comercialização de produtos alimentícios, com foco nos produtos prestes a perder a validade, mas o sistema aceita produtos em geral com uma longa validade ainda, mas o sistema ira sugerir que a empresa venda-os mais baratos. 
 
-#### 4.1.2. Objetivos Específicos
+#### 3.1.2. Objetivos Específicos
 
 - Fazer o levantamento de Requisitos Funcionais e Não Funcionais
 - Desenvolver diagrama de E R
@@ -80,11 +80,11 @@ O sistema realiza a comercialização de produtos alimentícios, com foco nos pr
 - Realizar testes de responsividade em dispositivos móvel
 - Implantar a aplicação em uma empresa
 
-### 4.2. Levantamento de Requisitos
+### 3.2. Levantamento de Requisitos
 
 Nesta seção iremos abordar os requisitos funcionais e não funcionais do sistema.
 
-#### 4.2.1. Levantamento de Requisitos Funcionais
+#### 3.2.1. Levantamento de Requisitos Funcionais
 
 - RF 01 - O sistema permitirá usuário se cadastrar.
 - RF 02 - O sistema permitirá o usuário alterar suas informações de perfil
@@ -102,7 +102,7 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 - RF 14 – O usuário terá a opção de desativar a conta
 - RF 15 - O usuário fara uma avaliação da compra
 
-#### 4.2.2 Requisitos Não-Funcionais
+#### 3.2.2 Requisitos Não-Funcionais
 
 - RNF 01 - Deve ser executado em um servidor web e estar hospedado em um provedor de sites
 - RNF 02 - O sistema será responsivo para ser utilizado em notebooks, tablets, iPad, smartphones
@@ -117,7 +117,7 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 - RNF 11 - A aplicação será desenvolvida em MVC
 
 
-## 4.3 Tecnologias Utilizadas
+## 3.3 Tecnologias Utilizadas
 Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstrap.
 
 O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a *World Wide Web* e é a tecnologia chave da internet.
@@ -139,11 +139,11 @@ O [FrameWork BootStrap](http://getbootstrap.com.br/) é o mais popular framework
 ```
 Figura 3. Tecnologias utilizadas.
 ```
-## 4.4. Diagramas
+## 3.4. Diagramas
 
 Para o desenvolvimento do projeto ComidaBarata.com foram utilizados 2 diagramas para auxiliar no desenvolvimento sendo eles: Modelo ER e o Diagrama de Casos de Uso.
 
-### 4.4.1. Diagrama ER
+### 3.4.1. Diagrama ER
 
 O sistema utiliza um banco de dados MySql e conta com 9 tabelas como pode ser visto na Figura 4, as seguintes tabelas são as principais do sistema.
 A tabela “Produto” é responsável por armazenar todo produto cadastrado no site.
@@ -153,9 +153,9 @@ A tabela “Denuncia” é responsável por armazenar as denúncias feita por us
 ![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER_270617.png)
 
 ```
-Figura 4. Diagrama ER
+Figura 3. Diagrama ER
 ```
-### 4.4.2 Diagrama de Casos de Uso
+### 3.4.2 Diagrama de Casos de Uso
 
 O diagrama de Casos de Uso pode ser visto a seguir na Figura 5 e descreve o cenário com as funções do sistema são identificados 3 atores responsáveis pela interação com o sistema.
 O ator “Usuário Físico” pode pesquisar os produtos, comprar, denunciar oferta com dados incorretos.
@@ -168,7 +168,7 @@ O ator “Administrador” pode avaliar denúncias, bloquear usuários, gerar re
 Figura 5. Diagrama Caso de Uso
 ```
 
-### 4.5. Imagens do sistema
+### 3.5. Imagens do sistema
 
 A Figura 6, traz um hotsite desenvolvido para comunicação e marketing do site, onde estará disponível opções para fazer entrar no sistema, efetuar cadastro, link para as redes social, alavancando o número de usuários a se inscreverem. 
 
@@ -215,7 +215,7 @@ Figura 10. Imagem do gráfico de marcas de produtos anunciados.
 Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
 ```
 
-## 5. Cronograma
+## 4. Cronograma
 
 |                                          | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -239,11 +239,11 @@ Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
-## 6. Conclusões 
+## 5. Conclusões 
 
 Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, na segunda etapa será finalizada as áreas dos clientes e administrativa, Elaboração de gráficos, estudo de tecnologias para desenvolver relatórios, será buscado empresas para implantar a ideia.  
 
-## 7. Referências
+## 6. Referências
 
 [Agencia Brasil] Elaine Patricia Cruz – Repórter da Agência Brasil Disponível em: http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade.  Acesso em: 12/03/2017.
 
