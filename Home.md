@@ -67,12 +67,12 @@ O sistema realiza a comercialização de produtos alimentícios, com foco nos pr
 
 #### 3.1.2. Objetivos Específicos
 
-- Fazer o levantamento de Requisitos Funcionais e Não Funcionais
-- Desenvolver diagrama de E R
-- Desenvolver diagrama de Caso de Uso
-- Desenvolver Banco de Dados
-- Escolher o Layout do sistema Web
-- Aprimorar os conhecimentos das linguagens de programação web
+- **Fazer o levantamento de Requisitos Funcionais e Não Funcionais**
+- **Desenvolver diagrama de E R**
+- **Desenvolver diagrama de Caso de Uso**
+- **Desenvolver Banco de Dados**
+- **Escolher o Layout do sistema Web**
+- **Aprimorar os conhecimentos das linguagens de programação web**
 - Desenvolver uma área administrativa
 - Desenvolver uma área de clientes
 - Reunião com representantes de empresas
