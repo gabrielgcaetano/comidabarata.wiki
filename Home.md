@@ -132,7 +132,7 @@ O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de
 
 O [FrameWork CodeIgniter](https://codeigniter.com/) é um poderoso framework PHP com uma pegada muito pequena, construída para desenvolvedores que precisam de um conjunto de ferramentas simples e elegante para criar aplicativos da Web completos.
 
-O [FrameWork BootStramp](http://getbootstrap.com.br/) é o mais popular framework HTML, CSS, e JS para desenvolvimento de projetos responsivo e focado para dispositivos móveis na web.
+O [FrameWork BootStrap](http://getbootstrap.com.br/) é o mais popular framework HTML, CSS, e JS para desenvolvimento de projetos responsivo e focado para dispositivos móveis na web.
 
 ![tecnologias](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/todasTecnologias.png)
 
