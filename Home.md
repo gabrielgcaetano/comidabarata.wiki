@@ -150,7 +150,7 @@ A tabela “Produto” é responsável por armazenar todo produto cadastrado no 
 A tabela “User” é responsável por armazenar os usuários do sistema.
 A tabela “Denuncia” é responsável por armazenar as denúncias feita por usuários do sistema.
 
-![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER20170922.PNG)
+![ER](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/ER20170923.PNG)
 
 ```
 Figura 3. Diagrama ER
@@ -180,7 +180,7 @@ Figura 6. Imagem da página inicial do Sistema
 
 A figura 7, página do anuncio do produto, contém os seus dados, logo da empresa que anunciou, opção de compra, logo abaixo temos um campo com os demais produtos da mesma empresa, a esquerda os anúncios em destaque, e um campo para o usuário assinar e receber as principais ofertas por e-mail, nesta etapa o usuário escolhera quantas unidades necessita e adiciona ao carrinho.
 
-![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtoDetalhado20170922.PNG)
+![Produto Detalhado](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtoDetalhado20170922.PNG)
 
 ```
 Figura 7. Imagem da página do anuncio. 
@@ -188,7 +188,7 @@ Figura 7. Imagem da página do anuncio.
 
 A figura 8, área do carrinho de compras é onde o usuário pode visualizar todos produtos escolhidos por ele antes de finalizar a compra, está etapa o usuário pode alterar a quantidade, remover o produto do carrinho ou finalizar o pedido gerando um cupom.
 
-![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/carrinhoDetalhado20170922.PNG)
+![Carrinho de Compras](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/carrinhoDetalhado20170922.PNG)
 
 ```
 Figura 8. Imagem do Carrinho de Compras. 
@@ -196,7 +196,7 @@ Figura 8. Imagem do Carrinho de Compras.
 
 A figura 9, área dos cupons do usuário, está etapa o usuário poderá verificar todos os cupons não utilizados por ele até o momento, contaram alguns campos importantes como o código do cupom (composto por 8 caracteres aleatórios entre letras maiúsculas e números) o dia e hora que foram gerados, valor pago e economizado.
 
-![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaCupons20170922.PNG)
+![Tela Cupons](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaCupons20170922.PNG)
 
 ```
 Figura 9. Imagem dos Cupons.
