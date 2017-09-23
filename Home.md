@@ -120,19 +120,19 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 ## 3.3 Tecnologias Utilizadas
 Para o desenvolvimento do projeto foi realizado análises sobre 7 tecnologias como pode ser visto na Figura 3: são elas HTML 5, CSS3 , JavaScript, PHP,  MySql, Framework CodeIgniter e Framework Bootstrap.
 
-O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) (Hypertext Markup Language) está na versão 5 é uma linguagem para estruturação e apresentação de conteúdo para a *World Wide Web* e é a tecnologia chave da internet.
+O [HTML 5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5) O HTML (HyperText Markup Language), do português linguagem de marcação de hipertexto, é a linguagem interpretada pelos navegadores, hoje se encontra na sua versão 5 e funciona no font-end como do parte designer do sistema ou seja a parte visível ao usuário.
 
 O [CSS 3](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) é a segunda mais nova versão das famosas *Cascading Style Sheets* (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas
 
 O [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) é uma linguagem de programação interpretada. Foi originalmente implementada como parte dos navegadores web para que scripts pudessem ser executados do lado do cliente e interagissem com o usuário sem a necessidade deste script passar pelo servidor, controlando o navegador, realizando comunicação assíncrona e alterando o conteúdo do documento exibido.
 
-O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: *Hypertext Preprocessor*) é uma linguagem de script *open source* de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.
+O [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php) (um acrônimo recursivo para PHP: *Hypertext Preprocessor*) é uma linguagem de script *open source* de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML, ela esta sendo utilizada como parte do back-end do projeto, ou seja é o mecanismo que funciona por traz do sistema, o que o usuário não vê.
 
-O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada) como interface.
+O [MySql](https://dev.mysql.com/doc/) é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada) como interface, foi escolhido essa tecnologia pois promete ser rápido, multi-threaded, multiusuário e robusto segundo o site do desenvolvedor.
 
-O [FrameWork CodeIgniter](https://codeigniter.com/) é um poderoso framework PHP com uma pegada muito pequena, construída para desenvolvedores que precisam de um conjunto de ferramentas simples e elegante para criar aplicativos da Web completos.
+O [FrameWork CodeIgniter](https://codeigniter.com/) é um Framework para quem desenvolve em PHP ele administra e organiza o projeto em modo MVC (Model, View e Controller), com o uso do CodeIgniter permite-se ter um aproveitamento melhor do tempo de desenvolvimento fornece uma infinidade de bibliotecas com diferenças tarefas mais comuns prontas.
 
-O [FrameWork BootStrap](http://getbootstrap.com.br/) é o mais popular framework HTML, CSS, e JS para desenvolvimento de projetos responsivo e focado para dispositivos móveis na web.
+O [FrameWork BootStrap](http://getbootstrap.com.br/) é o um Framework front-end que engloba as seguintes tecnologias HTML, CSS, e JS para desenvolvimento de projetos, ele serve como um facilitador para desenvolvimento rápido e ágil, ele se encontra na versão 3.3.7 responsivo e focado em adaptar telas web para para dispositivos móveis na web.
 
 ![tecnologias](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/todasTecnologias.png)
 
