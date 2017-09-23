@@ -14,6 +14,8 @@ Email - gabriel.goulartcaetano@gmail.com
 
 Prof. Me. Angelo Gonçalves da Luz
 
+Email - gabriel.goulartcaetano@gmail.com
+
 ## 1.	Introdução
 O *website* ComidaBarata.com tem como finalidade efetuar a comercialização de produtos alimentícios, proporcionando a empresa anunciar seus produtos, acompanhar as vendas e gerenciar através de gráficos e relatórios. O cliente poderá efetuar a compra dos produtos e emitir um comprovante para retirada no estabelecimento que anunciou.
 O projeto sera desenvolvido para web onde contara com diversas tecnologias englobadas para melhor interação do usuário com o sistema, contando com um sistema responsivo para ser utilizado em navegadores de celulares ate computadores.
