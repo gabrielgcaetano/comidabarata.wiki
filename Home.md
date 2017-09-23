@@ -170,7 +170,7 @@ Figura 5. Diagrama Caso de Uso
 
 ### 3.5. Imagens do sistema
 
-A figura 6, trás o layout da pagina principal da aplicação, onde estão disponíveis o menu para navegação em todas as subcategorias de produtos, um campo destinado a pesquisa dos produtos e os últimos anúncios dos 3 modos de exibição de anuncio Últimos Anúncios, Anúncios em Destaque e Anúncios de Produtos a Vencer.
+A figura 6, traz o layout da página principal da aplicação, onde estão disponíveis o menu para navegação em todas as subcategorias de produtos, um campo destinado a pesquisa dos produtos e os últimos anúncios dos 3 modos de exibição de anuncio Últimos Anúncios, Anúncios em Destaque e Anúncios de Produtos a Vencer.
 
 ![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaPrincipal20170922.PNG)
 
@@ -178,7 +178,7 @@ A figura 6, trás o layout da pagina principal da aplicação, onde estão dispo
 Figura 6. Imagem da página inicial do Sistema 
 ```
 
-A figura 7, página do anuncio do produto, contem os seus dados, logo da empresa que anunciou, opção de compra, logo abaixo temos um campo com os demais produtos da mesma empresa, a esquerda os anuncios em destaque, e um campo para o usuario assinar e receber as principais ofertas por email, nesta etapa o usuário escolhera quantas unidades nescessita e adiciona ao carrinho.
+A figura 7, página do anuncio do produto, contém os seus dados, logo da empresa que anunciou, opção de compra, logo abaixo temos um campo com os demais produtos da mesma empresa, a esquerda os anúncios em destaque, e um campo para o usuário assinar e receber as principais ofertas por e-mail, nesta etapa o usuário escolhera quantas unidades necessita e adiciona ao carrinho.
 
 ![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtoDetalhado20170922.PNG)
 
@@ -255,11 +255,3 @@ Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, n
 [CodeIgniter] CodeIgniter Disponível em: https://codeigniter.com/ .  Acesso em: 29/05/2017.
 
 [Marcos Santos] Leis Disponível em: http://www.portaldomarcossantos.com.br/2014/02/18/lei-prazo-de-vencimento-determina-que-produtos-proximos-da-data-de-validade-devem-ser-expostos-em-gondolas-especificas/ .  Acesso em: 20/07/2017.
-
-
-
-
-
-
-
-
