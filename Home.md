@@ -178,41 +178,28 @@ A figura 6, trás o layout da pagina principal da aplicação, onde estão dispo
 Figura 6. Imagem da página inicial do Sistema 
 ```
 
-A Figura 7, página de cadastro possui um formulário simples, desenvolvido com objetivo de ser rápido e prático.
+A figura 7, página do anuncio do produto, contem os seus dados, logo da empresa que anunciou, opção de compra, logo abaixo temos um campo com os demais produtos da mesma empresa, a esquerda os anuncios em destaque, e um campo para o usuario assinar e receber as principais ofertas por email, nesta etapa o usuário escolhera quantas unidades nescessita e adiciona ao carrinho.
 
-![Página de Cadastro](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/paginaCadastro.png)
-
-```
-Figura 7. Imagem da tela de cadastro.
-```
-A Figura 8, página com as últimas ofertas anunciadas no site e produtos em destaque.
-
-![Ultimas Ofertas](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtos_ofertas.png)
+![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/produtoDetalhado20170922.PNG)
 
 ```
-Figura 8. Imagem da tela de últimas ofertas.
+Figura 7. Imagem da página do anuncio. 
 ```
 
-A Figura 9, página dos meus anúncios, conta com uma lista dos seus produtos anunciados.
+A figura 8, area do carrinho de compras é onde o usuario pode vizualizar todos produtos escolhidos por ele antes de finalizar a compra, está etapa o usuario pode alterar a quantidade, remover o produto do carrinho ou finalizar o pedido gerando um cupom.
 
-![Meus Produtos](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/meusProdutos.png)
-
-```
-Figura 9. Imagem da tela de minhas ofertas.
-```
-
-Nas Figuras 10 e 11, podemos visualizar alguns dos tipos de gráficos disponíveis no sistema. 
-
-![Relatório Pizza](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_pizza_marcas.PNG)
+![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/carrinhoDetalhado20170922.PNG)
 
 ```
-Figura 10. Imagem do gráfico de marcas de produtos anunciados.
+Figura 8. Imagem do Carrinho de Compras. 
 ```
 
-![Relatório de Barra](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/relatorio_barra_top5.PNG)
+A figura 9, area dos cupons do usuário, está etapa o usuário podera verificar todos os cupons não utilizados por ele até o momento, contaram alguns campos importantes como o código do cupom (composto por 8 caracteres aleatorios entre letras maiusculas e numeros) o dia e hora que foram gerados, valor pago e economizado.
+
+![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaCupons20170922.PNG)
 
 ```
-Figura 11. Imagem da do gráfico dos 5 produtos mais visualizados do mês.
+Figura 9. Imagem dos Cupons.
 ```
 
 ## 4. Cronograma
