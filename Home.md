@@ -186,7 +186,7 @@ A figura 7, página do anuncio do produto, contém os seus dados, logo da empres
 Figura 7. Imagem da página do anuncio. 
 ```
 
-A figura 8, area do carrinho de compras é onde o usuario pode vizualizar todos produtos escolhidos por ele antes de finalizar a compra, está etapa o usuario pode alterar a quantidade, remover o produto do carrinho ou finalizar o pedido gerando um cupom.
+A figura 8, área do carrinho de compras é onde o usuário pode visualizar todos produtos escolhidos por ele antes de finalizar a compra, está etapa o usuário pode alterar a quantidade, remover o produto do carrinho ou finalizar o pedido gerando um cupom.
 
 ![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/carrinhoDetalhado20170922.PNG)
 
@@ -194,7 +194,7 @@ A figura 8, area do carrinho de compras é onde o usuario pode vizualizar todos 
 Figura 8. Imagem do Carrinho de Compras. 
 ```
 
-A figura 9, area dos cupons do usuário, está etapa o usuário podera verificar todos os cupons não utilizados por ele até o momento, contaram alguns campos importantes como o código do cupom (composto por 8 caracteres aleatorios entre letras maiusculas e numeros) o dia e hora que foram gerados, valor pago e economizado.
+A figura 9, área dos cupons do usuário, está etapa o usuário poderá verificar todos os cupons não utilizados por ele até o momento, contaram alguns campos importantes como o código do cupom (composto por 8 caracteres aleatórios entre letras maiúsculas e números) o dia e hora que foram gerados, valor pago e economizado.
 
 ![Tela Principal](https://github.com/gabrielgcaetano/comidabarata/blob/master/wiki/telaCupons20170922.PNG)
 
@@ -208,21 +208,21 @@ Figura 9. Imagem dos Cupons.
 |:------------------------------------------:|:-----:|:-----:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Fazer o Levantamento de requisitos       |  V  |     |      |     |     |     |     |     |     |     |
 | Fazer o Levantamento de Funcionalidades  |  V  |  V  |   V  |     |     |     |     |     |     |     |
-| Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  O  |     |     |     |     |     |
+| Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  V  |     |     |     |     |     |
 | Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
 | Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
-| Desenvolver área administrativa          |     |     |      |     |  O  |  X  |  X  |     |     |     |
-| Desenvolver área cliente                 |     |     |      |     |  O  |  X  |  X  |     |     |     |
-| Reunião com representante da empresa     |     |     |      |     |     |  X  |  X  |     |     |     |
-| Desenvolver relatório de venda mensal    |     |     |      |     |     |     |  X  |     |     |     |
+| Desenvolver área administrativa          |     |     |      |     |  O  |  O  |  O  |  X  |     |     |
+| Desenvolver área cliente                 |     |     |      |     |  O  |  O  |  O  |  X  |     |     |
+| Reunião com representante da empresa     |     |     |      |     |     |     |     |  X  |  X  |     |
+| Desenvolver relatório de venda mensal    |     |     |      |     |     |     |  O  |     |     |     |
 | Desenvolver relatório de anúncios ativos |     |     |      |     |     |     |     |  X  |     |     |
 | Desenvolver gráfico salvo x perdido      |     |     |      |     |     |     |     |     |  X  |     |
 | Desenvolver denúncia de conteúdo         |     |     |      |     |     |     |     |  X  |     |     |
 | Implantação da aplicação                 |     |     |      |     |     |     |     |  X  |  X  |     |
 | Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
 | Elaborar relatório final                 |     |  V  |   V  |  V  |     |     |     |     |     |     |
-| Elaborar artigo                          |     |     |      |     |     |  X  |  X  |  X  |     |     |
-| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  X  |  X  |  X  |  X  |
+| Elaborar artigo                          |     |     |      |     |     |     |  *  |  X  |  X  |     |
+| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  O  |  X  |  X  |  X  |
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
