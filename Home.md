@@ -86,35 +86,35 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 
 #### 3.2.1. Levantamento de Requisitos Funcionais
 
-- RF 01 - O sistema permitirá usuário se cadastrar.
-- RF 02 - O sistema permitirá o usuário alterar suas informações de perfil
-- RF 03 - O usuário poderá pesquisar ofertas por nome e categoria do produto
-- RF 04 – O usuário jurídico poderá anunciar produtos
-- RF 05 - O usuário jurídico poderá destacar anúncios
-- RF 06 - O sistema emitirá comprovante de compra
+- **RF 01 - O sistema permitirá usuário se cadastrar.**
+- **RF 02 - O sistema permitirá o usuário alterar suas informações de perfil**
+- **RF 03 - O usuário poderá pesquisar ofertas por nome e categoria do produto**
+- **RF 04 – O usuário jurídico poderá anunciar produtos**
+- **RF 05 - O usuário jurídico poderá destacar anúncios**
+- **RF 06 - O sistema emitirá comprovante de compra**
 - RF 07 - O usuário físico poderá denunciar um anúncio 
 - RF 08 - O anúncio ira informar as visualizações totais do conteúdo 
 - RF 09 - A aplicação deverá gerar relatório de vendas mensais
 - RF 10 - A aplicação deverá gerar relatório de todos anúncios ativos
 - RF 11 - A aplicação terá um gráfico de produtos salvos x perdidos
-- RF 12 - O usuário poderá ver o histórico de compras
+- **RF 12 - O usuário poderá ver o histórico de compras**
 - RF 13 - O sistema terá um "desperdisometro"
-- RF 14 – O usuário terá a opção de desativar a conta
+- **RF 14 – O usuário terá a opção de desativar a conta**
 - RF 15 - O usuário fara uma avaliação da compra
 
 #### 3.2.2 Requisitos Não-Funcionais
 
-- RNF 01 - Deve ser executado em um servidor web e estar hospedado em um provedor de sites
-- RNF 02 - O sistema será responsivo para ser utilizado em notebooks, tablets, iPad, smartphones
-- RNF 03 - O custo inicial para colocar a aplicação em funcionamento deve ser baixo
-- RNF 04 - Deve ser usado um banco de dados gratuito
-- RNF 05 - Todas as exclusões realizadas no sistema devem ocorrer de forma aparente, isto é, nada deve ser realmente removida do banco de dados
-- RNF 06 - A aplicação deve ser de fácil utilização
-- RNF 07 - O sistema irá cobrar uma porcentagem do valor da venda a empresa
-- RNF 08 - O sistema irá cobrar uma porcentagem extra dos anúncios destacados em caso de venda
-- RNF 09 - Para acessar a aplicação será necessário o login no sistema por um usuário e senha
-- RNF 10 - O sistema permitirá o cadastro de pessoas físicas e jurídicas
-- RNF 11 - A aplicação será desenvolvida em MVC
+- **RNF 01 - Deve ser executado em um servidor web e estar hospedado em um provedor de sites**
+- **RNF 02 - O sistema será responsivo para ser utilizado em notebooks, tablets, iPad, smartphones**
+- **RNF 03 - O custo inicial para colocar a aplicação em funcionamento deve ser baixo**
+- **RNF 04 - Deve ser usado um banco de dados gratuito**
+- **RNF 05 - Todas as exclusões realizadas no sistema devem ocorrer de forma aparente, isto é, nada deve ser realmente removida do banco de dados**
+- **RNF 06 - A aplicação deve ser de fácil utilização**
+- **RNF 07 - O sistema irá cobrar uma porcentagem do valor da venda a empresa**
+- **RNF 08 - O sistema irá cobrar uma porcentagem extra dos anúncios destacados em caso de venda**
+- **RNF 09 - Para acessar a aplicação será necessário o login no sistema por um usuário e senha**
+- **RNF 10 - O sistema permitirá o cadastro de pessoas físicas e jurídicas**
+- **RNF 11 - A aplicação será desenvolvida em MVC**
 
 
 ## 3.3 Tecnologias Utilizadas
