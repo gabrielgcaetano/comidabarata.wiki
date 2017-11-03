@@ -98,7 +98,7 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 - **RF 12 - O usuário poderá ver o histórico de compras**
 - RF 13 - O sistema terá um "desperdisometro"
 - **RF 14 – O usuário terá a opção de desativar a conta**
-- RF 15 - O usuário fara uma avaliação da compra
+- RF 15 - O usuário fara uma avaliação da compra em 3 categorias como atendimento, qualidade produto, satisfação.
 
 #### 3.2.2 Requisitos Não-Funcionais
 
