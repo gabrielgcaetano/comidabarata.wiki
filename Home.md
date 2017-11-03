@@ -228,8 +228,6 @@ Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
 Para vizualização do andamento do artigo [click aqui](https://www.overleaf.com/read/fmjccdfkymxd) .
 
-https://www.overleaf.com/read/fmjccdfkymxd
-
 ## 6. Conclusões 
 
 Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, na segunda etapa será finalizada as áreas dos clientes e administrativa, Elaboração de gráficos, estudo de tecnologias para desenvolver relatórios, será buscado empresas para implantar a ideia.  
