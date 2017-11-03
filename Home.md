@@ -226,7 +226,7 @@ Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
 ## 5. Andamento do Artigo
 
-Para vizualização do andamento do artigo [click aqui](https://www.overleaf.com/read/fmjccdfkymxd) .
+Para visualização do andamento do artigo [click aqui](https://www.overleaf.com/read/fmjccdfkymxd) .
 
 ## 6. Conclusões 
 
