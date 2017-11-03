@@ -224,11 +224,17 @@ Figura 9. Imagem dos Cupons.
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
-## 5. Conclusões 
+## 5. Andamento do Artigo
+
+Para vizualização do andamento do artigo [click aqui](https://www.overleaf.com/read/fmjccdfkymxd) .
+
+https://www.overleaf.com/read/fmjccdfkymxd
+
+## 6. Conclusões 
 
 Foi concluído todas as tarefas propostas pelo cronograma para primeira etapa, na segunda etapa será finalizada as áreas dos clientes e administrativa, Elaboração de gráficos, estudo de tecnologias para desenvolver relatórios, será buscado empresas para implantar a ideia.  
 
-## 6. Referências
+## 7. Referências
 
 [Agencia Brasil] Elaine Patricia Cruz – Repórter da Agência Brasil Disponível em: http://agenciabrasil.ebc.com.br/economia/noticia/2016-06/brasil-desperdica-40-mil-toneladas-de-alimento-por-dia-diz-entidade.  Acesso em: 12/03/2017.
 
