@@ -71,11 +71,11 @@ O sistema realiza a comercialização de produtos alimentícios, com foco nos pr
 - **Desenvolver Banco de Dados**
 - **Escolher o Layout do sistema Web**
 - **Aprimorar os conhecimentos das linguagens de programação web**
-- Desenvolver uma área administrativa
-- Desenvolver uma área de clientes
+- **Desenvolver uma área administrativa**
+- **Desenvolver uma área de clientes**
 - Reunião com representantes de empresas
-- Realizar testes das funcionalidades implementadas Web
-- Realizar testes de responsividade em dispositivos móvel
+- **Realizar testes das funcionalidades implementadas Web**
+- **Realizar testes de responsividade em dispositivos móvel**
 - Implantar a aplicação em uma empresa
 
 ### 3.2. Levantamento de Requisitos
@@ -84,17 +84,17 @@ Nesta seção iremos abordar os requisitos funcionais e não funcionais do siste
 
 #### 3.2.1. Levantamento de Requisitos Funcionais
 
-- **RF 01 - O sistema permitirá usuário se cadastrar.**
+- **RF 01 - O sistema permitirá usuário se cadastrar**
 - **RF 02 - O sistema permitirá o usuário alterar suas informações de perfil**
 - **RF 03 - O usuário poderá pesquisar ofertas por nome e categoria do produto**
 - **RF 04 – O usuário jurídico poderá anunciar produtos**
 - **RF 05 - O usuário jurídico poderá destacar anúncios**
 - **RF 06 - O sistema emitirá comprovante de compra**
 - RF 07 - O usuário físico poderá denunciar um anúncio 
-- RF 08 - O anúncio ira informar as visualizações totais do conteúdo 
-- RF 09 - A aplicação deverá gerar relatório de vendas mensais
+- **RF 08 - O anúncio ira informar as visualizações totais do conteúdo**
+- **RF 09 - A aplicação deverá gerar relatório de vendas mensais**
 - RF 10 - A aplicação deverá gerar relatório de todos anúncios ativos
-- RF 11 - A aplicação terá um gráfico de produtos salvos x perdidos
+- RF 11 - A aplicação terá um gráfico de produtos produtos mais vizualizados
 - **RF 12 - O usuário poderá ver o histórico de compras**
 - RF 13 - O sistema terá um "desperdisometro"
 - **RF 14 – O usuário terá a opção de desativar a conta**
