@@ -209,18 +209,18 @@ Figura 9. Imagem dos Cupons.
 | Estudar e Definir tecnologias do projeto |     |  V  |   V  |  V  |  V  |     |     |     |     |     |
 | Gerar diagramas de   classe ou ER        |     |  V  |   V  |     |     |     |     |     |     |     |
 | Gerar diagramas de   caso de uso         |     |  V  |   V  |     |     |     |     |     |     |     |
-| Desenvolver área administrativa          |     |     |      |     |  O  |  O  |  O  |  X  |     |     |
-| Desenvolver área cliente                 |     |     |      |     |  O  |  O  |  O  |  X  |     |     |
-| Reunião com representante da empresa     |     |     |      |     |     |     |     |  X  |  X  |     |
+| Desenvolver área administrativa          |     |     |      |     |  O  |  O  |  O  |  O  |  O  |     |
+| Desenvolver área cliente                 |     |     |      |     |  O  |  O  |  O  |  O  |  O  |     |
+| Reunião com representante da empresa     |     |     |      |     |     |     |     |  *  |  *  |     |
 | Desenvolver relatório de venda mensal    |     |     |      |     |     |     |  O  |     |     |     |
-| Desenvolver relatório de anúncios ativos |     |     |      |     |     |     |     |  X  |     |     |
-| Desenvolver gráfico salvo x perdido      |     |     |      |     |     |     |     |     |  X  |     |
-| Desenvolver denúncia de conteúdo         |     |     |      |     |     |     |     |  X  |     |     |
-| Implantação da aplicação                 |     |     |      |     |     |     |     |  X  |  X  |     |
+| Desenvolver relatório de anúncios ativos |     |     |      |     |     |     |     |  V  |     |     |
+| Desenvolver gráfico salvo x perdido      |     |     |      |     |     |     |     |     |  O  |     |
+| Desenvolver denúncia de conteúdo         |     |     |      |     |     |     |     |  O  |     |     |
+| Implantação da aplicação                 |     |     |      |     |     |     |     |  O  |  O  |     |
 | Modelar banco   de dados                 |     |  V  |   V  |     |     |     |     |     |     |     |
 | Elaborar relatório final                 |     |  V  |   V  |  V  |     |     |     |     |     |     |
-| Elaborar artigo                          |     |     |      |     |     |     |  *  |  X  |  X  |     |
-| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  O  |  X  |  X  |  X  |
+| Elaborar artigo                          |     |     |      |     |     |     |  O  |  O  |  O  |     |
+| Testar funcionalidades e responsividade  |     |     |      |     |     |     |  O  |  O  |  O  |  X  |
 
 Legenda: (v) realizado (X) a ser realizado (*) atrasado ou (O) em andamento
 
